@@ -1,5 +1,5 @@
 # Paradox-Like-Map-Creator-Online
-This is a Map Creator inspired in Paradox's grand strategy games. 
+This is a Map Creator inspired in Paradox's grand strategy games. \
 
 You can:\
 -Paint and Edit Provinces shapes.\
@@ -9,7 +9,7 @@ You can:\
 -Load EU4 saves (except ironman)\
 -Place reference Images and adjust them with the stock map to create accurate frontiers.\
 
-I'm interested in adding:
+I'm interested in adding:\
 -Support for other Paradox Games (Victoria 2).\
 -The ability to download your edited save and play it in game.\
 -Main Menu.\

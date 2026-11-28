@@ -5,11 +5,15 @@ You can:
 -Create and Merge Countries.
 -Export the whole Image to .PNG.
 -Download and load the Backup of your Map.
--Customize the transparency between Countries and Reliefs.
+-Load EU4 saves (except ironman)
+-Place reference Images and adjust them with the stock map to create accurate frontiers.
 
 I'm interested in adding:
--Timeline made by Historical Maps.
--The Ability to place reference Images to create accurate frontiers.
--Multiplayer Gamemode to play with Friends or other People, just like PX games.
+-Support for other Paradox Games (Victoria 2).
+-The ability to download your edited save and play it in game.
+-Main Menu.
+-Save sessions localy (like cookies).
 
-This is Unfinished, and I'm more out than in when it comes to this project, but I'll work in this for now.
+I'm also interested in making a PX like game, but as a separate project.
+
+This is Work in Progress.
